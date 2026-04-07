@@ -1,0 +1,13 @@
+pytesseract
+opencv-python
+pillow
+pdf2image
+streamlit
+fastapi
+uvicorn
+python-multipart
+pandas
+numpy
+flask
+werkzeug
+mysql-connector-python
